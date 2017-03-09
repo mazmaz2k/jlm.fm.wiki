@@ -9,7 +9,7 @@
 <img src="http://www.picgifs.com/clip-art/cartoons/south-park/clip-art-south-park-680243.jpg" width="100" height="100">
 <a href="https://github.com/aditayri">
 <img src="http://moviesmedia.ign.com/movies/image/article/699/699373/isouth-parki-smug-alert-20060330031520554-000.jpg" width="100" height="100">
-<sup>1</sup>
+<sup></sup>
 
 ## Team Diversity
 We are 4 man
