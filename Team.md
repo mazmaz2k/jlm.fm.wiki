@@ -38,5 +38,3 @@ the old and new voices in our society and community.
 We discuss development at our [gitter channel](https://gitter.im/jce-il/JLM.FM) 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 We also have whatsapp group, for fast responding.
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
