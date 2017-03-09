@@ -12,23 +12,27 @@
 <sup></sup>
 
 ## Team Diversity
-We are 4 man
+We are 5 students in the JCE,
+every student came from different culture.
+Each Student has a strong and a weak side at coding and understanding, so in our group,
+each group member helps each other to gain extra knowledge and abilities.
 
 ## Client
-The client is a non-profit JLM.FM web radio
-
+JLM.FM is a Jerusalem-based social internet radio, which was born from
+the need for a non-institutional radio that would reflect the unique
+face of the Israeli and Jerusalemite culture, and the combination of
+the old and new voices in our society and community.
 
 
 ## Team Values
 
-1. A
-2. B
-3. C
+1. Collaboration between the team members
+2. Adjusting to projects quickly 
+3. Professionalism (Not Omri).
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/JLM.FM)
-
+We discuss development at our [gitter channel](https://gitter.im/jce-il/JLM.FM) 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
+We also have whatsapp group, for fast responding.
 
 <sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
