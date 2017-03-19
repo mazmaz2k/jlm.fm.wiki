@@ -5,7 +5,10 @@ Our first step involves an initial planning and general drawing of the core func
 The third part would be writing a simple user interface as fast as possible to present a functional app to our client (even if not fully realised as of yet), after that we will work closely with our contacts to produce a pleasing interface, based on real patients feedback if possible. Finally we would add additional features, assuming our schedule would allow it.
 ### Initial Feature List
 
-0.
+0. Broadcast schedule
+1. Play and stop buttons for the radio app
+2. Galery
+3. Radio Programs
 
 ### Initial Planning
 
@@ -35,6 +38,7 @@ The third part would be writing a simple user interface as fast as possible to p
 ## Development
 
 ### Tools
+
 Angular2
 
 ### Deployment
@@ -51,8 +55,5 @@ Modular coding convention with the tools of angular2
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
-### Testing Strategy
-
-e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
 
 
