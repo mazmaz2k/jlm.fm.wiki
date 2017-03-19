@@ -55,5 +55,7 @@ Modular coding convention with the tools of angular2
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
+### Use case
+
 
 
