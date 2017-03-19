@@ -1,8 +1,15 @@
 # Project Inception / Planning Page
 
 ### Process
-Our first step involves an initial planning and general drawing of the core functionality of our app and the systems at play while figuring out how they should work with each other. also, we had to set-up our git repository to be able to upload and share data easiy with each other. 
-The third part would be writing a simple user interface as fast as possible to present a functional app to our client (even if not fully realised as of yet), after that we will work closely with our contacts to produce a pleasing interface, based on real patients feedback if possible. Finally we would add additional features, assuming our schedule would allow it.
+
+Our first step involves an initial planning and general drawing of the core functionality of our app and the systems at play, our main challenge at this point is to how they should work together. also, we had to set-up our git repository to be able to upload and share data easily with each other.Next step is to write the program core functionality and connect to the JLM.FM server. 
+The third part would be writing a simple user interface as fast as possible to present a functional app to our client so it can give us feedback. after that we will work closely with our client contact to produce a pleasing interface, based on real patients feedback if possible. Finally if there is still time we would add additional features.
+### Initial Feature List
+
+0.Easy and clear user interface.
+1.Setting up connection radio server.
+2.connect remotely to the radio feed.
+3.connect remotely to the radio previously feeds(or online stories) that on the server.
 ### Initial Feature List
 
 0. Broadcast schedule
