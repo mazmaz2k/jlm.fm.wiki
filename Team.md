@@ -32,9 +32,9 @@ the old and new voices in our society and community.
 
 1. Collaboration between the team members
 2. Adjusting to projects quickly 
-3. Professionalism (Not Omri).
+3. Professionalism.
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/JLM.FM) 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-We also have whatsapp group, for fast responding.
+We also have whatsapp group, for fast communication.
