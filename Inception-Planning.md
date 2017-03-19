@@ -15,10 +15,11 @@ The third part would be writing a simple user interface as fast as possible to p
 |---|------|----------|----------|
 | 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 2 | New Team | Low | Diversity will help us overcome problems |
-| 3 | One of the team members will be unreachable  | Medium |Explain the significance of the project and one can cover the other |
-| 4 |Lack of punctuality|Low |Meeting with the client once a week to check the progress |
-| 5 | Lack of experience with the framework | High |   |
-| 6 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 3 | One of the team members will be unreachable  | Medium |Explain the significance <br/>of the project and one can cover the other |
+| 4 | Lack of punctuality| Low |Meeting with the client once a week to check the progress |
+| 5 | Lack of experience with the framework | High | Get assistance from the lecturer and from the Internet.  |
+| 6 | The client expectation will be very high | Medium | We will reach a compromise with the client |
+| 7 | The client is not sure about his final product  | High | We will suggest him few ideas about the application. |
 
 ## Development
 
