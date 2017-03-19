@@ -27,7 +27,8 @@ The third part would be writing a simple user interface as fast as possible to p
 Angular2
 
 ### Deployment
-Firebase
+
+https://www.heroku.com/
 
 ### Version Control
 
