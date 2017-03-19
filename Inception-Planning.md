@@ -56,8 +56,6 @@ Modular coding convention with the tools of angular2
 
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
-
 ### Use case
 
 ![Deployment Diagram](http://oi63.tinypic.com/2w3ubcw.jpg)
