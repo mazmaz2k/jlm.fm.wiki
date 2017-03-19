@@ -57,5 +57,5 @@ Modular coding convention with the tools of angular2
 
 ### Use case
 
-
+![Deployment Diagram](http://oi63.tinypic.com/2w3ubcw.jpg)
 
