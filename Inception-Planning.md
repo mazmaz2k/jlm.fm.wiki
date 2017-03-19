@@ -9,6 +9,17 @@ The third part would be writing a simple user interface as fast as possible to p
 
 ### Initial Planning
 
+|   | Task | Time To Complete (Days) |
+|---|------|-------------------------|
+| 1 | Meeting with the client |  1  |
+| 2 | Think about the sketch of the application | 3 |
+| 3 | Build prototype sketch and present it to the client | 14 |
+| 4 | Think about all the functions for the application | 7 |
+| 5 | Start building the application with Angular2 | 21 |
+| 6 | Testing the application with the client framework | 4 |
+| 7 | Bug Fix | 2 |
+| 8 | Present the final project to the client | 1 | 
+
 ### Risk Management
 
 |   | Risk | Severity | Response |
