@@ -5,7 +5,7 @@
 ###  [[SRS-Review-Summary]]
 
 ## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
+[link](./SRS.docx)
 
 ## Introduction
 ### Goal
