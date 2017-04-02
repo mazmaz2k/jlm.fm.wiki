@@ -8,13 +8,13 @@ This Document will describe the system architecture.
 
 ## The goal of this design page are:
 
-1.Preparation for the realization of our software.
-2.Help us to split the tasks of the implementation between team members.
+1. Preparation for the realization of our software.
+2 Help us to split the tasks of the implementation between team members.
 3. Checking correctness of software design.
 4. Save coding cumbersome
 5. Realizing preparation clearly code
 6. Focus on the developments we should think about in advance, before we start coding.
-7.In this document you will find several diagrams: Deployment diagram, CRC Cards& Class diagram and sequence diagrams.
+7. In this document you will find several diagrams: Deployment diagram, CRC Cards& Class diagram and sequence diagrams.
 
 ### Main Product Features & Capabilities
 
