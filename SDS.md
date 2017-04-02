@@ -9,7 +9,7 @@ This Document will describe the system architecture.
 ## The goal of this design page are:
 
 1. Preparation for the realization of our software.
-2 Help us to split the tasks of the implementation between team members.
+2. Help us to split the tasks of the implementation between team members.
 3. Checking correctness of software design.
 4. Save coding cumbersome
 5. Realizing preparation clearly code
