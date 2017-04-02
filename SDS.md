@@ -6,7 +6,7 @@ According to the use cases and the user stories we described on the SRS page bef
 
 This Document will describe the system architecture.
 
-# The goal of this design page are:
+## The goal of this design page are:
 
 1.Preparation for the realization of our software.
 2.Help us to split the tasks of the implementation between team members.
