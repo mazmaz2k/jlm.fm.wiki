@@ -18,6 +18,17 @@ This Document will describe the system architecture.
 
 ### Main Product Features & Capabilities
 
+|      | **Capability**  | **Capability Description** | **Risk Level** |         
+| ----- | ------------ | ------------------------------ | ------------------------------------ | 
+|1| Add new rooms | the system's admin will have the capability to add new rooms with detailed capabilities such as room's capacity and location | Critical |
+|2| Set schedule system | assign time spans for reservations | Critical |
+|3| Initialize constraints  | determine system constraints for rooms and time spans | Critical |
+|4| Make a reservation | reserve a room as a client, according to the schedule constraints  | Critical |
+|5| Collision prevention  | make sure no two dependent events collide | Critical |
+|6| Manage activities  | implementing manageability capabilities for each room's reservation | Medium |
+|7| Search/sort activities  | enable complex search functions for ease of use | Low|
+
+
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
