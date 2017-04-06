@@ -21,9 +21,10 @@ This Document will describe the system architecture.
 |      | **Capability**  | **Capability Description** | **Risk Level** |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
 |1| Play internet radio streamer | the main feature that allow to listers listen to the radio programs of radio jim.fm  | Critical |
-|2| Collision prevention  | make sure no two dependent events collide | Critical |
-|3|DB Access            | When needed to insert/update/select/delete Data                                |Meddium|
-|4|Security             | Access from outside to private information                   |Critical |
+|2|The Streamer supports multithreading             | The Streamer supports playing, also when we accessing to other apps                   |Low |
+|3| Collision prevention  | make sure no two dependent events collide | Critical |
+|4|DB Access            | When needed to insert/update/select/delete Data                                |Medium|
+|5|Security             | Access from outside to private information                   |Critical |
 
 
 ## Related Documentation
