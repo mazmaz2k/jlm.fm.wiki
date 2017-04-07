@@ -45,7 +45,7 @@ This Document will describe the system architecture.
 <img src="https://github.com/mazmaz2k/jlm.fm/blob/master/classDiagram.png" alt="Deployment diagram" width="500" height="350">
 
 ### Behaviour : State Diagrams
-<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/StatechartDiagram.png" alt="Deployment diagram" width="700" height="400">
+<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/StatechartDiagram.png" alt="Deployment diagram" width="800" height="500">
 
 ### Persistence
 
