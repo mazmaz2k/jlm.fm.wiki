@@ -42,7 +42,7 @@ This Document will describe the system architecture.
 
 ### CRC Cards & Class Diagrams
 
-<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/classDiagram.png" alt="Deployment diagram" width="650" height="300">
+<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/classDiagram.png" alt="Deployment diagram" width="500" height="350">
 
 ### Behaviour : Sequence and/or State Diagrams
 
