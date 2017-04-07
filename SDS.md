@@ -38,7 +38,7 @@ This Document will describe the system architecture.
 
 ### Deployment Diagrams
 
-<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/deploymentDiagram.png" alt="Deployment diagram" width="600" height="200">
+<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/deploymentDiagram.png" alt="Deployment diagram" width="650" height="300">
 
 ### CRC Cards & Class Diagrams
 
