@@ -44,8 +44,8 @@ This Document will describe the system architecture.
 
 <img src="https://github.com/mazmaz2k/jlm.fm/blob/master/classDiagram.png" alt="Deployment diagram" width="500" height="350">
 
-### Behaviour : Sequence and/or State Diagrams
-
+### Behaviour : State Diagrams
+<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/StatechartDiagram.png" alt="Deployment diagram" width="500" height="350">
 ### Persistence
 
 ### Non-functional Requirements
