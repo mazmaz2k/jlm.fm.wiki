@@ -55,6 +55,30 @@ This Document will describe the system architecture.
 * AngularFire2 provides simple management interface which does not require any knowledge in software development or programming languages.
 * Security
 
-### Initial Test Plan (optional)
+### Initial Test Plan
+
+|   | Task | Time To Complete (Days) |
+|---|------|-------------------------|
+| 1 | Meeting with the client |  1  |
+| 2 | Think about the sketch of the application | 3 |
+| 3 | Build prototype sketch and present it to the client | 14 |
+| 4 | Think about all the functions for the application | 7 |
+| 5 | Start building the application with Angular2 | 21 |
+| 6 | Testing the application with the client framework | 4 |
+| 7 | Bug Fix | 2 |
+| 8 | Present the final project to the client | 1 | 
+
+### Risk Management
+
+|   | Risk | Severity | Response |
+|---|------|----------|----------|
+| 1 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 2 | New Team | Low | Diversity will help us overcome problems |
+| 3 | One of the team members will be unreachable  | Medium |Explain the significance <br/>of the project and one can cover the other |
+| 4 | Lack of punctuality| Low |Meeting with the client once a week to check the progress |
+| 5 | Lack of experience with the framework | High | Get assistance from the lecturer and from the Internet.  |
+| 6 | The client expectation will be very high | Medium | We will reach a compromise with the client |
+| 7 | The client is not sure about his final product  | High | We will suggest him few ideas about the application. |
+
 
 ### Wireframes
