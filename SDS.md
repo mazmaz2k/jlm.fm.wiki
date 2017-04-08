@@ -48,6 +48,7 @@ This Document will describe the system architecture.
 <img src="https://github.com/mazmaz2k/jlm.fm/blob/master/StatechartDiagram.png" alt="Deployment diagram" width="1000" height="400">
 
 ### Persistence
+<img src="https://github.com/mazmaz2k/jlm.fm/blob/master/Persistence.png" alt="Deployment diagram" width="1000" height="400">
 
 ### Non-functional Requirements
 
