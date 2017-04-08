@@ -51,8 +51,9 @@ This Document will describe the system architecture.
 <img src="https://github.com/mazmaz2k/jlm.fm/blob/master/Persistence.png" alt="Deployment diagram" width="1000" height="400">
 
 ### Non-functional Requirements
-
-#### Security
+* All system’s components are based on angular2, as required.
+* AngularFire2 provides simple management interface which does not require any knowledge in software development or programming languages.
+* Security
 
 ### Initial Test Plan (optional)
 
