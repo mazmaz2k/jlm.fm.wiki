@@ -37,12 +37,14 @@ The third part would be writing a simple user interface as fast as possible to p
 | 5 | Lack of experience with the framework | High | Get assistance from the lecturer and from the Internet.  |
 | 6 | The client expectation will be very high | Medium | We will reach a compromise with the client |
 | 7 | The client is not sure about his final product  | High | We will suggest him few ideas about the application. |
-
+| 8 | The client server will collapse with large amount of users| High | We will suggest him to buy better server. |
+| 9 | Our app design will be rejected by the client   | Low| We will talk about the design  after the meeting of the prototype. |
+| 10 | Our app functionality  will be rejected by the client  | Medium | We will talk about the design  on the first meeting and keep in touch on regular basis. |
 ## Development
 
 ### Tools
 
-Angular2
+Android studio
 
 ### Deployment
 
