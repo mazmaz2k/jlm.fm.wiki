@@ -16,7 +16,7 @@
 ### User Manual
 https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual
 ### Developer Manual
-
+https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
