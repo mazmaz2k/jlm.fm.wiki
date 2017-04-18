@@ -18,7 +18,7 @@ the possibility to listen local radio JLM.FM comfortably fast and without any tr
 
 * Run the application by tap on the icon.
 
-The application is friendly User GUI, so the user can immediately understand the meaning of each button.
+* The application is friendly User GUI, so the user can immediately understand the meaning of each button.
 
 **Bug Report:**
 
