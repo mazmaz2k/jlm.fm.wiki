@@ -13,8 +13,10 @@
 * Testing.
 * Produce the prototype.
 ## Documentaion
-# User Manual
+### User Manual
 https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual
+### Developer Manual
+
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
