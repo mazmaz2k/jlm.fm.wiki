@@ -1,15 +1,15 @@
 * [[Home]] 
 * [[Team]]
-* [[Pre-project:]]
+* Pre-project:
   * [[Inception Planning|Inception-Planning#inception-Planning]]
   * [[Slide SRS|SRS#srs]]
       * [[SRS Review Summary|SRS Review Summary#srs Review Summary]]
   * [[SDS|SDSn#sds]]
-* [[Iterations:]]
+* Iterations:
   * [[Iteration 0 ZFR|Iteration 0 ZFR#Iteration 0 ZFR]]
   * [[Iteration 1|Iteration 1#Iteration 1]]
   * [[Iteration 2|Iteration 2#Iteration 2]]
   * [[Iteration 3|Iteration 2#Iteration 3]]
   * [[Iteration 4|Iteration 2#Iteration 4]]
-* [[Manuals:]]
+* Manuals:
   * [[user manual|user manual#user manual]]
