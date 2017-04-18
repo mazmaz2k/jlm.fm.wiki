@@ -12,4 +12,4 @@
   * [[Iteration 3|Iteration 2#Iteration 3]]
   * [[Iteration 4|Iteration 2#Iteration 4]]
 * Manuals:
-  * [[user manual|user manual#user manual]]
+  * [[User Manual|User Manual#User Manual]]
