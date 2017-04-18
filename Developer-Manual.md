@@ -4,7 +4,7 @@ To Access the code send an email to mazmaz2k@gmail.com,
 With an explanation why do you need the code, and how would you help the application 
 to improve.
 
-## CopyRight
+## Copy Rights
 
 Copyright © 2017 by JCE - Jerusalem College Of Engineering.
 
