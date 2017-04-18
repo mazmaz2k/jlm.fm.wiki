@@ -5,8 +5,13 @@
 * Make the application by the requirements of the client. 
 * To make organized managements.
 * To make quality development using software engineering tools.
+* To show the prototype to the client.
 
 ## Team Roles
+* Organized managements.
+* Create the product.
+* Testing.
+* Produce the prototype.
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
