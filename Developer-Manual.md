@@ -1,4 +1,4 @@
-## Get Access To The Code:
+## Get Access To The Code
 
 To Access the code send an email to mazmaz2k@gmail.com,
 With an explanation why do you need the code, and how would you help the application 
