@@ -1,0 +1,22 @@
+This product is local JLM radio application 
+
+****About The Product:
+This is an android application, it's purpose is to let the user 
+the possibility to listen local radio JLM.FM comfortably fast and without any trouble.
+
+**** How To Install And Use The Application:
+* Download the prototype application from the link beneath.
+https://github.com/mazmaz2k/jlm.fm/blob/master/JLM.FM.apk
+* Install the application on the device by tapping on it and accept with all the require terms.
+* Run the application.
+* Press Play/Stop to start/stop the streaming.
+
+**** How To Use:
+* Run the application by tap on the icon.
+The application is friendly User GUI, so the user can immediately understand the meaning of each button.
+
+**** Bug Report:
+For report any bugs issue or any other problem with application,
+Please contact us at email: mazmaz2k@gmail.com or by opening an issue at github.
+
+  
