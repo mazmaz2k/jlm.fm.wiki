@@ -4,7 +4,7 @@
   * [[Inception Planning|Inception-Planning#inception-Planning]]
   * [[Slide SRS|SRS#srs]]
       * [[SRS Review Summary|SRS Review Summary#srs Review Summary]]
-  * [[SDS|SDSn#sds]]
+  * [[SDS|SDS#sds]]
 * Iterations:
   * [[Iteration 0 ZFR|Iteration 0 ZFR#Iteration 0 ZFR]]
   * [[Iteration 1|Iteration 1#Iteration 1]]
