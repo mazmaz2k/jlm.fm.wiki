@@ -13,3 +13,4 @@
   * [[Iteration 4|Iteration 2#Iteration 4]]
 * Manuals:
   * [[User Manual|User Manual#User Manual]]
+  * [[Developer Manual|Developer Manual#Developer Manual]]
