@@ -1,7 +1,11 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
-
+*
+*
+*
+*
+*
 ## Team Roles
 
 ## Task Management
