@@ -1,11 +1,11 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
-*
-*
-*
-*
-*
+* Divide the development into small tasks.
+* Make the application by the requirements of the client. 
+* To make organized managements.
+* To make quality development using software engineering tools.
+
 ## Team Roles
 
 ## Task Management
