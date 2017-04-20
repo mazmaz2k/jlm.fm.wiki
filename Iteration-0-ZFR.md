@@ -22,7 +22,7 @@ https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
 #### Screen shots
-[url=https://postimg.org/image/4g03w3m1p/][img]https://s14.postimg.org/r4pavo3fl/About_Us.png[/img][/url][url=https://postimage.io/index.php?lang=russian]image share[/url][url=https://certificity.com]certificity.com[/url]
+<a href='https://postimg.org/image/4g03w3m1p/' target='_blank'><img src='https://s14.postimg.org/4g03w3m1p/About_Us.png' border='0' alt='postimage'/></a>
 ## Documentation
 Relevant docs. diagrams
 
