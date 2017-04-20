@@ -23,6 +23,7 @@ https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual
 #### Total Estimation
 #### Screen shots
 <a href='https://postimg.org/image/4g03w3m1p/' target='_blank'><img src='https://s14.postimg.org/4g03w3m1p/About_Us.png' border='0' alt='postimage'/></a>
+<a href='https://postimg.org/image/i5miezjfz/' target='_blank'><img src='https://s3.postimg.org/i5miezjfz/Tools.png' border='0' alt='postimage'/></a>
 ## Documentation
 Relevant docs. diagrams
 
