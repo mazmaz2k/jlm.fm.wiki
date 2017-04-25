@@ -51,4 +51,4 @@ We are making the application by <br/>the knowledge of the first meeting with th
 
 ### Process, Methods & Tools
 
-## Next [[Iter1-MVP-XXX]] Planning
+## Next [[Iteration 1 - MVP]] Planning
