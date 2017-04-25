@@ -51,4 +51,4 @@ We are making the application by <br/>the knowledge of the first meeting with th
 
 ### Process, Methods & Tools
 
-## Next [[Iteration 1 - MVP]] Planning
+## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-1--MVP#Iteration-1---MVP) Planning
