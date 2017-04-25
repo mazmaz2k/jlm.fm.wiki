@@ -6,6 +6,8 @@
 * To make organized managements.
 * To make quality development using software engineering tools.
 * To show the prototype to the client.
+* Version control.
+* Create for the project user manual and developer manual.
 
 ## Team Roles
 * Organized managements.
