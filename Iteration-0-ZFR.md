@@ -44,7 +44,7 @@ The final release date we estimate by 20.06.2017.
 <a href='https://postimg.org/image/6wq4u7aqf/' target='_blank'><img src='https://s23.postimg.org/6wq4u7aqf/Main_Screen.jpg' border='0' alt='postimage'/></a>
 ## Meeting Summaries
 
-The client refuse to come to the meetings every time<br/> we determine with him.
+The client refuse to come to the meetings every time<br/> we set with him.
 We are making the application by <br/>the knowledge of the first meeting with the client.
 
 ## Retrospective
