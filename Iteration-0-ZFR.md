@@ -14,6 +14,16 @@
 * Create the product.
 * Testing.
 * Produce the prototype.
+## User Stories
+### User:
+* Connecting to the main frame of the application.
+* Play/Stop the radio streaminig.
+* Send an e-mail to the company.
+* View the gallery of the application.
+* Double tap the screen to exit the application.
+* Mute button. 
+* Features can be added later on the semester.
+ 
 ## Documentaion
 ### User Manual
 https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual
