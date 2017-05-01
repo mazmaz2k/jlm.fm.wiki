@@ -59,13 +59,13 @@ This Document will describe the system architecture.
 
 |   | Task | Time To Complete (Days) |
 |---|------|-------------------------|
-| 1 | Meeting with the client |  1  |
-| 2 | Think about the sketch of the application | 3 |
-| 3 | Build prototype sketch and present it to the client | 14 |
-| 4 | Think about all the functions for the application | 7 |
-| 5 | Start building the application with Angular2 | 21 |
+| 1 | Test app with various Android versions |  1  |
+| 2 | Test app with various devices | 3 |
+| 3 | Test gallery activity | 3 |
+| 4 | Test sending email to admin | 2 |
+| 5 | Test share app throw social media| 2 |
 | 6 | Testing the application with the client framework | 4 |
-| 7 | Bug Fix | 2 |
+| 7 | final Bug Fix | 2 |
 | 8 | Present the final project to the client | 1 | 
 
 ### Risk Management
