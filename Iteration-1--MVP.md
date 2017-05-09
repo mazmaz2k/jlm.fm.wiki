@@ -8,3 +8,27 @@ The prototype software would:
 * Display gallery activity.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/35)
 
 at the end of this iteration, we would have also defined software requirements and also our software design, according client requests.
+
+## Retro prespective - goals and results:
+* 
+*
+
+## Some Pictures of What did we implement
+
+## Roles:
+
+# Issue Management:
+
+# MVP
+
+# Client connections:
+
+# Missions finished until now:
+
+# Iteration Conclusion:
+Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter gruop , where all the members are always being connected and updated.
+
+Next iteration [Iteration 2](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-2)
+
+
+
