@@ -51,7 +51,7 @@ the client liked the prototype functionality .
 the client wanted to change the app design to a single page app with minimum functions we need to change all the design. just "play function" and "share" and "contact us option" . 
 
 
-#Prototype summary
+## Prototype summary
 we finished the prototype design and made the code .
 here is the apk [link](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
 ## Retrospective
