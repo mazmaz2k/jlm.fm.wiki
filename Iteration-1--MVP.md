@@ -21,7 +21,7 @@ at the end of this iteration, we would have also defined software requirements a
 
 # MVP
 
-# Client connections:
+# Client review and connections :
 
 # Missions finished until now:
 
