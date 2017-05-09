@@ -47,6 +47,13 @@ The final release date we estimate by 20.06.2017.
 The client refuse to come to the meetings every time<br/> we set with him.
 We are making the application by <br/>the knowledge of the first meeting with the client.
 
+the client liked the prototype functionality .
+the client wanted to change the app design to a single page app with minimum functions we need to change all the design. just "play function" and "share" and "contact us option" . 
+
+
+#Prototype summary
+we finished the prototype design and made the code .
+here is the apk [link](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
 ## Retrospective
 
 ### Process, Methods & Tools
