@@ -53,9 +53,12 @@ the client wanted to change the app design to a single page app with minimum fun
 
 ## Prototype summary
 we finished the prototype design and made the code .
+The prototype the prototype was built mainly using the technology that is going to be used in the final product, mainly to have our hands down on the programming language and environment that will used,the language we will be using is android its derived from Java  it support andriod platforms only. :
 here is the apk [link](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
 ## Retrospective
 
-### Process, Methods & Tools
+## version control summary:
+We already started using the version control we already merged between all the different components
+that are mentioned above using github with git and visual studio code .
 
 ## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-1--MVP#Iteration-1---MVP) Planning
