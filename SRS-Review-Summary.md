@@ -29,7 +29,7 @@
 * design will be decided with client
 * Android app
 
-here is his mail after the meating [link](https://github.com/mazmaz2k/jlm.fm/blob/master/client%20review.png)
+here is his mail after the meeting [link](https://github.com/mazmaz2k/jlm.fm/blob/master/client%20review.png)
 
 ## Technological experience with prototype.
 
