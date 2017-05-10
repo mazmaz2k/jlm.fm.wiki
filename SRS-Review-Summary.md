@@ -19,7 +19,7 @@
 | 2 | talk with cilent about  design  |       Doron & Gashawo       |    to be started |
 | 3 | push notification	 | Alex | Done |
 | 4 | connect to server  | Adi  | Done |
-| 5 | Make initial design    | Omri | Done |
+| 5 | Make initial(prototype only) design    | Omri | Done |
 
 
 ## client's requirements mail
