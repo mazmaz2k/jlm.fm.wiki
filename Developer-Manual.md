@@ -19,10 +19,10 @@ Debug Version (.apk) : need to have android . studio(android)
 
 ## Task Management
 
-[Product Backlog](https://github.com/mazmaz2k/jlm.fm/labels/Backlog)
-[Product open issues](https://github.com/mazmaz2k/jlm.fm/issues?q=is%3Aopen+is%3Aissue)
-[Bug Report](https://github.com/mazmaz2k/jlm.fm/labels/Bug)
-[Project Board link](https://github.com/mazmaz2k/jlm.fm/projects/1)
+* [Product Backlog](https://github.com/mazmaz2k/jlm.fm/labels/Backlog)
+* [Product open issues](https://github.com/mazmaz2k/jlm.fm/issues?q=is%3Aopen+is%3Aissue)
+* [Bug Report](https://github.com/mazmaz2k/jlm.fm/labels/Bug)
+* [Project Board link](https://github.com/mazmaz2k/jlm.fm/projects/1)
 
 
 ## Copy Rights
