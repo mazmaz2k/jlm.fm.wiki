@@ -62,6 +62,6 @@ We already started using the version control we already merged between all the d
 that are mentioned above using github with git and visual studio code .
 
 ## Meeting Summaries
-[link to meeting summaries]()
+[link to meeting summaries](https://docs.google.com/document/d/1x_mYBGyYEaJNiXE23M7m4ZL3-0bsaKkix47vrpCRQHE/edit?usp=sharing)
 
 ## Next [Iteration 1 - MVP](https://docs.google.com/document/d/1x_mYBGyYEaJNiXE23M7m4ZL3-0bsaKkix47vrpCRQHE/edit?usp=sharing) Planning
