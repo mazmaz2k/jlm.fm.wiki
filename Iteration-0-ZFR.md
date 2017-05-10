@@ -61,4 +61,7 @@ here is the apk [link](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1
 We already started using the version control we already merged between all the different components
 that are mentioned above using github with git and visual studio code .
 
+## Meeting Summaries
+[link to meeting summaries]
+
 ## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-1--MVP#Iteration-1---MVP) Planning
