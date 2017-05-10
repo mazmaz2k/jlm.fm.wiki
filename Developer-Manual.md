@@ -17,8 +17,12 @@ Debug Version (.apk) : need to have android . studio(android)
 
 * BUG: there will be in the github a project tab upon entry will see all bug listed in the bug column as well as done part and in progress ** in order to work on it assign yourself ** and good luck.
 
+## Task Management
 
-
+[Product Backlog](https://github.com/mazmaz2k/jlm.fm/labels/Backlog)
+[Product open issues](https://github.com/mazmaz2k/jlm.fm/issues?q=is%3Aopen+is%3Aissue)
+[Bug Report](https://github.com/mazmaz2k/jlm.fm/labels/Bug)
+[Project Board link](https://github.com/mazmaz2k/jlm.fm/projects/1)
 
 
 ## Copy Rights
