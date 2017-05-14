@@ -9,7 +9,7 @@ The prototype software would:
 
 at the end of this iteration, we would have also defined software requirements and also our software design, according client requests.
 
-## Retro prespective - goals and results:
+## Retrospective - goals and results:
 * 
 *
 
