@@ -21,26 +21,35 @@ at the end of this iteration, we would have also defined software requirements a
 
 ## Roles:
 master SCRUM.
+work as a team.
 
 # Issue Management:
-[link to iteration 1 issues](https://github.com/mazmaz2k/jlm.fm/milestone/3)
+* [link to iteration 1 issues](https://github.com/mazmaz2k/jlm.fm/milestone/3)
+* [progress](https://github.com/mazmaz2k/jlm.fm/projects/1)
 
 # MVP
+We implemented a design for the app and we added features like
+mute button ,sending message via e-mail, link to facebook page,
+ about us link , exit notification , share the app and gallery slide.
 
 # Client review and connections :
 We connect with the client by whatsapp and e-mail
 and if needed we meet him personally 
-so far the client improve with the prototype we did  
+so far the client improve with the prototype we did  .
 
 
 # Missions finished until now:
 * connecting the app to the streaming server.
 * mute button.
-* navigate the address to the owner of the app (JLM.FM).
+* navigate the addresso of the mail to the owner of the app (JLM.FM).
 * Link to facebook page of the company.  
+* exit notification .
+* gallery slide .
+* Share the up .
+
 
 # Iteration Conclusion:
-Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter gruop , where all the members are always being connected and updated.
+Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter group , where all the members are always being connected and updated.
 
 Next iteration [Iteration 2](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-2)
 
