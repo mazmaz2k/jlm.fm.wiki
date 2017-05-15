@@ -23,6 +23,7 @@ at the end of this iteration, we would have also defined software requirements a
 master SCRUM.
 
 # Issue Management:
+[link to iteration 1 issues](https://github.com/mazmaz2k/jlm.fm/milestone/3)
 
 # MVP
 
