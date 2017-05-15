@@ -10,20 +10,29 @@ The prototype software would:
 at the end of this iteration, we would have also defined software requirements and also our software design, according client requests.
 
 ## Retro prespective - goals and results:
-* 
-*
+* We now have a design of the radio app 
+* We have an alternative design for the app
 
 ## Some Pictures of What did we implement
 
 ## Roles:
+
 
 # Issue Management:
 
 # MVP
 
 # Client review and connections :
+We connect with the client by whatsapp and e-mail
+and if needed we meet him personally 
+so far the client improve with the prototype we did  
+
 
 # Missions finished until now:
+* connecting the app to the streaming server.
+* mute button.
+* navigate the address to the owner of the app (JLM.FM).
+* Link to facebook page of the company.  
 
 # Iteration Conclusion:
 Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter gruop , where all the members are always being connected and updated.
