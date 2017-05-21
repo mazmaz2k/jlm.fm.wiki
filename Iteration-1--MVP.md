@@ -1,4 +1,4 @@
-#Iteration 1 
+# Iteration 1 
 At this Iteration we would have a prototype software complete.
 The prototype software would:
 * Display radio main page.[link of issue](https://github.com/mazmaz2k/jlm.fm/issues/49)
@@ -13,7 +13,7 @@ at the end of this iteration, we would have also defined software requirements a
 * We now have a design of the radio app 
 * We have an alternative design for the app
 
-## Some Pictures of What did we implement
+## Some Pictures of we implement :
 <a href='https://postimg.org/image/4g03w3m1p/' target='_blank'><img src='https://s14.postimg.org/4g03w3m1p/About_Us.png' border='0' alt='postimage'/></a>
 <a href='https://postimg.org/image/i5miezjfz/' target='_blank'><img src='https://s3.postimg.org/i5miezjfz/Tools.png' border='0' alt='postimage'/></a>
 <a href='https://postimg.org/image/jihugtpfh/' target='_blank'><img src='https://s22.postimg.org/jihugtpfh/Notification.jpg' border='0' alt='postimage'/></a>
@@ -41,15 +41,16 @@ so far the client improve with the prototype we did  .
 # Missions finished until now:
 * connecting the app to the streaming server.
 * mute button.
-* navigate the addresso of the mail to the owner of the app (JLM.FM).
-* Link to facebook page of the company.  
+* send mail to JLM.FM home mail.
+* button that links to Facebook page of the company.  
+* button that links to home page of the company .
 * exit notification .
-* gallery slide .
-* Share the up .
+* gallery slide without  design .
+* Share the app  .
 
 
 # Iteration Conclusion:
-Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter group , where all the members are always being connected and updated.
+Our team works very well together, we have via meetings on skype an also have a Whatsapp group and Gitter group , where all the members always stay connected and updated.
 
 Next iteration [Iteration 2](https://github.com/mazmaz2k/jlm.fm/wiki/Iteration-2)
 
