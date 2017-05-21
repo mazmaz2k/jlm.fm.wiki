@@ -20,8 +20,9 @@ at the end of this iteration, we would have also defined software requirements a
 <a href='https://postimg.org/image/6wq4u7aqf/' target='_blank'><img src='https://s23.postimg.org/6wq4u7aqf/Main_Screen.jpg' border='0' alt='postimage'/></a>
 
 ## Roles:
-master SCRUM.
-work as a team.
+* Adi  master SCRUM.
+* Omri, Adi and Alex work on app design.
+* Doron and  Gashawo work on fix email and fix notification.
 
 # Issue Management:
 * [link to iteration 1 issues](https://github.com/mazmaz2k/jlm.fm/milestone/3)
