@@ -18,7 +18,8 @@ at the end of this iteration, we would have also defined software requirements a
 <a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic1.jpeg' width="120" height="180"></a>
 <a href='https://postimg.org/image/jihugtpfh/' target='_blank'><img src='https://s22.postimg.org/jihugtpfh/Notification.jpg' border='0' alt='postimage'/></a>
 <a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic2.jpeg' width="120" height="180"></a>
-
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic3.jpeg' width="120" height="180"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic4.jpeg' width="120" height="180"></a>
 ## Roles:
 * Adi  master SCRUM.
 * Omri, Adi and Alex work on app design.
