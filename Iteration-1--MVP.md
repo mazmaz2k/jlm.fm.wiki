@@ -15,11 +15,11 @@ at the end of this iteration, we would have also defined software requirements a
 
 ## Some Pictures of we implement :
 <a href='https://postimg.org/image/4g03w3m1p/' target='_blank'><img src='https://s14.postimg.org/4g03w3m1p/About_Us.png' border='0' alt='postimage'/></a>
-<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic1.jpeg' width="120" height="180"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic/itar1-pic1.jpeg' width="120" height="180"></a>
 <a href='https://postimg.org/image/jihugtpfh/' target='_blank'><img src='https://s22.postimg.org/jihugtpfh/Notification.jpg' border='0' alt='postimage'/></a>
-<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic2.jpeg' width="120" height="180"></a>
-<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic3.jpeg' width="120" height="180"></a>
-<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic4.jpeg' width="120" height="180"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic/itar1-pic2.jpeg' width="120" height="180"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic/itar1-pic3.jpeg' width="120" height="180"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic/itar1-pic4.jpeg' width="120" height="180"></a>
 ## Roles:
 * Adi  master SCRUM.
 * Omri, Adi and Alex work on app design.
