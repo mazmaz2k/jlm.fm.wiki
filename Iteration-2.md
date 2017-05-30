@@ -18,6 +18,9 @@ we can change any time we want ,the background image that represents the status 
 
 ## Some Pictures of What did we implement
 
+**mongoDB connaction and background swapping**
+![Current MongoDB DataBase](https://github.com/mazmaz2k/jlm.fm/blob/master/the%20current%20data%20on%20mongoDB.png)
+![Background Swapping](https://github.com/mazmaz2k/jlm.fm/blob/master/background_swiping.png)
 ## Roles:
 
 
