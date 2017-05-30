@@ -11,8 +11,8 @@ The prototype software would:
 at the end of this iteration, we would have also defined software requirements and also our software design, according client requests.
 
 ## Retrospective - goals and results:
-* We connected the application to database MongoDB and now on the main page
-we can change images from the DB to the app.
+* We connected the application to MongoDB database and now on the main page
+we can change any time we want ,the background image that represents the status of the app.
 * The notification of the application is now fixed.
 * Now a client who use the application can send an direct e-mail to the manager of the radio.
 
