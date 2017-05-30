@@ -1,4 +1,4 @@
-  #Iteration 2
+#Iteration 2
 At this Iteration we would have a prototype software complete.
 The prototype software would:
 * Display radio main page.[link of issue](https://github.com/mazmaz2k/jlm.fm/issues/49)
