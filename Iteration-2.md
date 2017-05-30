@@ -27,6 +27,7 @@ we can change any time we want ,the background image that represents the status 
 * Making the connection from the app to the mongoDB DataBase: Gashawo Moges,Alex Havkin.
 * Design the new feature on the main activity GUI: Doron Azizi.
 
+- And the rest of the other things we did together as a team.
 # Issue Management:
 [link to issues](https://github.com/mazmaz2k/jlm.fm/milestone/4)
 
