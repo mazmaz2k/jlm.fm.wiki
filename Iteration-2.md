@@ -1,30 +1,36 @@
-##Iteration 2
+#Iteration 2
 At this Iteration we would have a prototype software complete.
 The prototype software would:
 * Display radio main page.[link of issue](https://github.com/mazmaz2k/jlm.fm/issues/49)
 * Finish end -email in the navigation bar.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/50)
 * work on share button.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/51)
 * fix notification display. [here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/52)
+* Connecting the application to database. [here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/53)
 * Display gallery activity.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/35)
 
 at the end of this iteration, we would have also defined software requirements and also our software design, according client requests.
 
 ## Retrospective - goals and results:
-* 
-*
+* We connected the application to database MongoDB and now on the main page
+we can change images from the DB to the app.
+* The notification of the application is now fixed.
+* Now a client who use the application can send an direct e-mail to the manager of the radio.
 
 ## Some Pictures of What did we implement
 
 ## Roles:
 
-# Issue Management:
 
-# Client connections:
+# Issue Management:
+[link to issues](https://github.com/mazmaz2k/jlm.fm/milestone/4)
 
 # Missions finished until now:
+* Send e-mail to the manager of the radio application.
+* Design the main page by gallery slide.
+* Connect the application to database to import pictures.
 
 # Iteration Conclusion:
-Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter gruop , where all the members are always being connected and updated.
+Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter group , where all the members are always being connected and updated.
 
 Next iteration 
 
