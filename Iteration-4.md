@@ -43,8 +43,8 @@ we can change any time we want ,the background image that represents the status 
 [App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
 # Documentation
 ## Manuals:
-[User Manual](https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual#User-Manual)
-[Developers-Manual](https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual)
+* [User Manual](https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual#User-Manual)
+* [Developers-Manual](https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual)
 
 # Iteration Conclusion:
 Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter group , where all the members are always being connected and updated.
