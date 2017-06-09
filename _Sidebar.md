@@ -10,7 +10,7 @@
   * [[Iteration 0 ZFR|Iteration 0 ZFR#Iteration 0 ZFR]]
   * [[Iteration 1 - MVP|Iteration 1- MVP#Iteration 1 - MVP]]
   * [[Iteration 2|Iteration 2#Iteration 2]]
-  * [[Iteration 3 -Tests|Iteration 3#Iteration 3]]
+  * [[Iteration 3 -Tests|Iteration 3 -TESTS]]
 * Manuals:
   * [[User Manual|User Manual#User Manual]]
   * [[Developer Manual|Developer Manual#Developer Manual]]
