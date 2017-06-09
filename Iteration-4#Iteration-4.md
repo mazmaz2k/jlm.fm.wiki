@@ -26,7 +26,7 @@ we can change any time we want ,the background image that represents the status 
 * Creating The MonogoDB on the Cloud: Adi Tayri,Omri Mizrahi.
 * Making the connection from the app to the mongoDB DataBase: Gashawo Moges,Alex Havkin.
 * Design the new feature on the main activity GUI: Doron Azizi.
-
+**- And the rest of the other things we did together as a team.**
 
 ## Screen shots
 * Project Management Board - Iter4 - Start:
@@ -34,12 +34,12 @@ we can change any time we want ,the background image that represents the status 
 * Project Management Board - Iter4 - End:
 ![Project Management Board - Iter4 - End](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20end.png)
 
-**- And the rest of the other things we did together as a team.**
 
-# Issue Management:
+
+## Issue Management:
 [link to issues](https://github.com/mazmaz2k/jlm.fm/milestone/4)
 
-# Deployment
+## Deployment
 [App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
 # Documentation
 ## Manuals:
