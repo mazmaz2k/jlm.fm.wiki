@@ -8,6 +8,8 @@ to improve.
 
 * if a bug was discovered please report it to us: use mazmaz2k@gmail.com or open a bug issue or message us in gitter chat (link in the main README) and we will take care of it.
 
+* we use mogodb service database with https://mlab.com server.
+
 * We are using github for version control (doing the best we can to keep it up to date) we only merge working code (built) so the latest version of the code will be on github the server is deployed is heroku (last iteration will be moved to permanent Domain).
 * Build Notes : written in Android we use Android Studio as our IDE .
 Debug Version (.apk) : need to have android . studio(android)
