@@ -4,7 +4,7 @@ At this Iteration we would have to change design in the app.
 * Display radio main page.[link of issue](https://github.com/mazmaz2k/jlm.fm/issues/49)
 * Finish end -email in the navigation bar.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/50)
 * work on share button.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/51)
-* fix notification display. [here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/52)
+* fix notification when exit app. [here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/38)
 * Connecting the application to database. [here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/53)
 * Display gallery activity.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/35)
 
