@@ -5,6 +5,18 @@ Iteration Conclusion:
 All the tests in the previous iteration passed without faults,
 specifically the tests for different kinds of android versions.
 
+
+## Some Pictures of What did we implement
+
+**mongoDB connaction and background swapping**
+![Current MongoDB DataBase](https://github.com/mazmaz2k/jlm.fm/blob/master/the%20current%20data%20on%20mongoDB.png)
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/1.png' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/2.jpg' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/3.jpg' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/4.jpg' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/5.jpg' width="220" height="280"></a>
+
+
 ## Updated User Manual
 
 [User Manual](https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual#User-Manual)
