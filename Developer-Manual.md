@@ -1,18 +1,20 @@
 ## Get Access To The Code
 
-To Access the code send an email to mazmaz2k@gmail.com,
+To Access the code send an email to dev.oja10@gmail.com,
 With an explanation why do you need the code, and how would you help the application 
 to improve.
 
 # Documention
 
-* if a bug was discovered please report it to us: use mazmaz2k@gmail.com or open a bug issue or message us in gitter chat (link in the main README) and we will take care of it.
+* If a bug was discovered please report it to us: use dev.oja10@gmail.com or open a bug issue or message us in gitter chat (link in the main README) and we will take care of it.
 
-* we use mogodb service database with https://mlab.com server.
+* We use mongoDB service database with https://mlab.com server.
 
 * We are using github for version control (doing the best we can to keep it up to date) we only merge working code (built) so the latest version of the code will be on github the server is deployed is heroku (last iteration will be moved to permanent Domain).
+
 * Build Notes : written in Android we use Android Studio as our IDE .
-Debug Version (.apk) : need to have android . studio(android)
+Debug Version (.apk) : need to have android . studio(android).
+
 * Test – will build set of tests (dynamically each time new addition) to insure correct functionality (too many manual checks take a lot of time to be performed after each release).
 
 * ALL releases will be (debug releases) before last iteration will do a final release present it to the client for feedback and last changed (no difference between release and debug version).
@@ -22,8 +24,11 @@ Debug Version (.apk) : need to have android . studio(android)
 ## Task Management
 
 * [Product Backlog](https://github.com/mazmaz2k/jlm.fm/labels/Backlog)
+
 * [Product open issues](https://github.com/mazmaz2k/jlm.fm/issues?q=is%3Aopen+is%3Aissue)
+
 * [Bug Report](https://github.com/mazmaz2k/jlm.fm/labels/Bug)
+
 * [Project Board link](https://github.com/mazmaz2k/jlm.fm/projects/1)
 
 
@@ -31,4 +36,4 @@ Debug Version (.apk) : need to have android . studio(android)
 
 ### Copyright © 2017 by JCE - Jerusalem College Of Engineering.
 
-All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying, recording, or other electronic or mechanical methods, without the prior written permission of the publisher, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law. For permission requests, send a request to: mazmaz2k@gmail.com .
+All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying, recording, or other electronic or mechanical methods, without the prior written permission of the publisher, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law. For permission requests, send a request to: dev.oja10@gmail.com .
