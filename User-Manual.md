@@ -8,22 +8,32 @@ The application displays images from remote location.
 
 **How To Install:**
 * You can install the prototype or the final release by your choose
+
 * Download the prototype application from [here](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk). 
 
 * Download the final release applicatoin from [here](https://github.com/mazmaz2k/jlm.fm/blob/master/app-release.apk).
 
 * Install the application on the device by tapping on it and accept with all the require terms.
+
 * Run the application.
 
 **How To Use:**
 * Run the application by tap on the icon.
+
 * The Stream start automatically right after starting the application.
+
 * We have a buffer, that saves live streaming by press the pause button.
+
 * Press Play/Stop to start/stop the streaming.
+
 * You can Share the application by pressing on the Share button.
+
 * You can Send email through email button.
+
 * You can Mute/Unmute the sound off by the clicking on the sound icon.
+
 * In settings, you can shut down the notifications display.
+
 * Read about us more in the about us menu.
 
 **Bug Report:**
