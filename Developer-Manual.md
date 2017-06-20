@@ -28,21 +28,7 @@ We delete any apk files from the repository, that save us that other programmers
 
 * BUG: there will be in the github a project tab upon entry will see all bug listed in the bug column as well as done part and in progress ** in order to work on it assign yourself ** and good luck.
 
-
-## Team Spirit
-
-* The team work with synergy.
-
-* We divided one big mission into couple submissions, and assigned every team member to a submission.
-
-* We helped each other with difficult submissions.
-
-* Example:
-In the beginning of the project, we didnt know how to connect to the main streaming server.
-We spend a lot of working hours to understand how it works, how to use it properly and to make it works.
-After a lot of unsuccessfully attempts, we finally successes. 🥇 🥇 🥇 🥇 🥇 🥇 🥇 <br>
-It was in the first iteration - you can see the issue about this problem in the [link](https://github.com/mazmaz2k/jlm.fm/issues/58).
-    
+   
 
 ## Task Management
 
