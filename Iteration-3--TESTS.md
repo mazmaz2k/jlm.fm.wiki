@@ -45,7 +45,7 @@ we can change any time we want ,the background image that represents the status 
 [link to issues](https://github.com/mazmaz2k/jlm.fm/milestone/4)
 
 ## Deployment
-[App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
+[App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-release.apk)
 # Documentation
 ## Manuals:
 * [User Manual](https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual#User-Manual)
