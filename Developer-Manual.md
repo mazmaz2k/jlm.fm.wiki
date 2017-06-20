@@ -19,7 +19,30 @@ Debug Version (.apk) : need to have android . studio(android).
 
 * ALL releases will be (debug releases) before last iteration will do a final release present it to the client for feedback and last changed (no difference between release and debug version).
 
+* Product security - the main security weakness is to create a signed apk file that will be seen in the github files.
+We delete any apk files from the repository, that save us that other programmers wont do reverse engineering on the product.
+
+* Product security - In the mongoDB link, we removed all the reference about passwords and username from the main activity. 
+ 
+* Pay Attention - The application wont work without internet connection.
+
 * BUG: there will be in the github a project tab upon entry will see all bug listed in the bug column as well as done part and in progress ** in order to work on it assign yourself ** and good luck.
+
+
+## Team Spirit
+
+* The team work with synergy.
+
+* We divided one big mission into couple submissions, and assigned every team member to a submission.
+
+* We helped each other with difficult submissions.
+
+* Example:
+In the beginning of the project, we didnt know how to connect to the main streaming server.
+We spend a lot of working hours to understand how it works, how to use it properly and to make it works.
+After a lot of unsuccessfully attempts, we finally successes. 🥇 🥇 🥇 🥇 🥇 🥇 🥇 <br>
+It was in the first iteration - you can see the issue about this problem in the [link](https://github.com/mazmaz2k/jlm.fm/issues/58).
+    
 
 ## Task Management
 
