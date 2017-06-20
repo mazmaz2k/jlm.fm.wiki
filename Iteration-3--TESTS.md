@@ -20,7 +20,12 @@ we can change any time we want ,the background image that represents the status 
 
 **mongoDB connaction and background swapping**
 ![Current MongoDB DataBase](https://github.com/mazmaz2k/jlm.fm/blob/master/the%20current%20data%20on%20mongoDB.png)
-![Background Swapping](https://github.com/mazmaz2k/jlm.fm/blob/master/background_swiping.png)
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/1.png' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/2.jpg' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/3.jpg' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/4.jpg' width="220" height="280"></a>
+<a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/5.jpg' width="220" height="280"></a>
+
 ## Roles:
 * We will split the work among 3 teams:
 * Creating The MonogoDB on the Cloud: Adi Tayri,Omri Mizrahi.
