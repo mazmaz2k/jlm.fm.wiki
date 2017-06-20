@@ -48,13 +48,20 @@ we can change any time we want ,the background image that represents the status 
 * Design the new feature on the main activity GUI: Doron Azizi.
 **- And the rest of the other things we did together as a team.**
 
-## Screen shots
-* Project Management Board - Iter4 - Start:
-![Project Management Board - Iter4 - Start](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20Start.png)
-* Project Management Board - Iter4 - End:
-![Project Management Board - Iter4 - End](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20end.png)
+## Team Spirit
 
+* The team work with synergy.
 
+* We divided one big mission into couple submissions, and assigned every team member to a submission.
+
+* We helped each other with difficult submissions.
+
+* Example:
+In the beginning of the project, we didnt know how to connect to the main streaming server.
+We spend a lot of working hours to understand how it works, how to use it properly and to make it works.
+After a lot of unsuccessfully attempts, we finally successes. 🥇 🥇 🥇 🥇 🥇 🥇 🥇 <br>
+It was in the first iteration - you can see the issue about this problem in the [link](https://github.com/mazmaz2k/jlm.fm/issues/58).
+ 
 
 ## Issue Management:
 [link to issues](https://github.com/mazmaz2k/jlm.fm/milestone/4)
