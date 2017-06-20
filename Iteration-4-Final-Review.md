@@ -1,5 +1,6 @@
 # Iteration 4  Final Review
 At this Iteration we would have review about the project.
+## [Here Iteration issue](https://github.com/mazmaz2k/jlm.fm/issues/59) 
 ## Iteration 3 review:
 Iteration Conclusion:
 All the tests in the previous iteration passed without faults,
@@ -49,10 +50,10 @@ It was in the first iteration - you can see the issue about this problem in the 
  
 
 ## Issue Management:
-[link to issues](https://github.com/mazmaz2k/jlm.fm/milestone/4)
+[link to issues](https://github.com/mazmaz2k/jlm.fm/issues/59)
 
 ## Deployment
-[App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-debug1.2.apk)
+[App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-release.apk)
 
 # Iteration Conclusion:
 Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter group , where all the members are always being connected and updated.
