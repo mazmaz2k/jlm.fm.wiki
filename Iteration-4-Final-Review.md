@@ -41,12 +41,9 @@ we can change any time we want ,the background image that represents the status 
 <a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/4.jpg' width="220" height="280"></a>
 <a><img src='https://github.com/mazmaz2k/jlm.fm/blob/master/ScreenShots/5.jpg' width="220" height="280"></a>
 
-## Roles:
-* We will split the work among 3 teams:
-* Creating The MonogoDB on the Cloud: Adi Tayri,Omri Mizrahi.
-* Making the connection from the app to the mongoDB DataBase: Gashawo Moges,Alex Havkin.
-* Design the new feature on the main activity GUI: Doron Azizi.
-**- And the rest of the other things we did together as a team.**
+## Team Develop process:
+Because we achieved in the firsts iteration must of the functionality to work properly iteration length were enough.
+The clients didnt gave feedback about any process of the work, so iterations were complete in time.
 
 ## Team Spirit
 
