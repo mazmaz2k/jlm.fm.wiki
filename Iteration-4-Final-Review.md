@@ -100,7 +100,7 @@ Of course, everything went well when we proceed without the client (we had permi
 * **wiki page**- it has details of all the project stages, with relevant documents, code snippets and link to. 
 * **Giiter- GitHub chat** - online availability of lecturers and members of the project.
 
-## guest lecturer
+## Guest lecturer
 During the project, the guest lecturer has given us technical and practical advice, that assisted us in understanding and executing our ideas with the different technologies. 
 At the end of each iteration the guest lecturer has given us knowledge that assisted us in the next iteration.
 
