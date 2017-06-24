@@ -72,13 +72,15 @@ Team works very well together, we have meetings on skype an also have a Whatsapp
 * **Project size:** for the first time during our studies we had to face one big and complex project, Therefore we need to learn and adapt to different way to work.
 
 ## Working with client
+* The Customer did not cooperate with us at all. Did not tell us what he expected from the app.
+He did not answer emails and any other form of communication(here what we expect from him). 
 * we think one of the big differences between this course to other courses is the fact that this project was conducted with the client requirements and expectations.
 * we had to show the progress of the project throughout the development stages, and see if the customer satisfied, if he wasn't we should have to change the product according to client requirements.
 * it gives us a different perspective on how projects are conducted in the labor market.
 * during the project we needed to be able to add features according to client's wishes.
 
 ## What worked well, and what didn't
-* **Worked **- Team work. we always stayed in touch, helped each other, connected by mails, whatsapp, Facebook, meeting in the college's. We always made sure that all the tasks are about to be finished at time and helped each other if we saw that it didn't.
+* **Worked** - Team work. we always stayed in touch, helped each other, connected by mails, whatsapp, Facebook, meeting in the college's. We always made sure that all the tasks are about to be finished at time and helped each other if we saw that it didn't.
 * **Didn't worked** - At first communication with the client was a little slow. It took time for the client to respond to emails and phone calls so the progress was slower.
 Of course, everything went well after the first meeting with them, and it was made clear.
 
