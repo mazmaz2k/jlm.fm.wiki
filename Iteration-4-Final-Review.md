@@ -81,8 +81,8 @@ He did not answer emails and any other form of communication(here what we expect
 
 ## What worked well, and what didn't
 * **Worked** - Team work. we always stayed in touch, helped each other, connected by mails, whatsapp, Facebook, meeting in the college's. We always made sure that all the tasks are about to be finished at time and helped each other if we saw that it didn't.
-* **Didn't worked** - At first communication with the client was a little slow. It took time for the client to respond to emails and phone calls so the progress was slower.
-Of course, everything went well after the first meeting with them, and it was made clear.
+* **Didn't worked** - At first communication with the client was a little slow. It took time for the client to respond to emails and phone calls so the progress was slower if we got any response.
+Of course, everything went well when we proceed without the client (we had permission to do it).
 
 ## What will we do in the next project
 * A team leader has been established from the start, who will divide the tasks between the team members and will be the main contact with the client, which will make more order in the project and everyone will know exactly what he should to do.
