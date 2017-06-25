@@ -1,5 +1,7 @@
 # Iteration 1 
 At this Iteration we would have a prototype software complete.
+## Total Estimation
+We estimate the work length to be at 3 weeks
 The prototype software would:
 * Display radio main page.[link of issue](https://github.com/mazmaz2k/jlm.fm/issues/49)
 * Finish end -email in the navigation bar.[here is issue link](https://github.com/mazmaz2k/jlm.fm/issues/50)
@@ -10,6 +12,9 @@ The prototype software would:
 at the end of this iteration, we would have also defined software requirements and also our software design, according client requests.
 
 ## Retrospective - goals and results:
+### Process, Methods & Tools
+
+* We used Android Studio as our main developing environment. Each of us written his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
 * We now have a design of the radio app 
 * We have an alternative design for the app
 
