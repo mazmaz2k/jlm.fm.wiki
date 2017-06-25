@@ -50,10 +50,10 @@ We used Android Studio as our main developing environment. Each of us writes his
 [App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-release.apk)
 
 ## Screen shots
-* Project Management Board - Iter4 - Start:
-![Project Management Board - Iter4 - Start](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20Start.png)
-* Project Management Board - Iter4 - End:
-![Project Management Board - Iter4 - End](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20end.png)
+* Project Management Board - Iter2 - Start:
+![Project Management Board - Iter2 - Start](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20Start.png)
+* Project Management Board - Iter2 - End:
+![Project Management Board - Iter2 - End](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20end.png)
 
 # Documentation
 ## Manuals:
