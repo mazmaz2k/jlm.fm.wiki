@@ -46,6 +46,13 @@ We used Android Studio as our main developing environment. Each of us writes his
 * Send e-mail to the manager of the radio application.
 * Design the main page by gallery slide.
 * Connect the application to database to import pictures.
+## Deployment
+[App release ](https://github.com/mazmaz2k/jlm.fm/blob/master/app-release.apk)
+
+# Documentation
+## Manuals:
+* [User Manual](https://github.com/mazmaz2k/jlm.fm/wiki/User-Manual#User-Manual)
+* [Developers-Manual](https://github.com/mazmaz2k/jlm.fm/wiki/Developer-Manual#Developer-Manual)
 
 ## Total Estimation
 We estimate the work length to be at 3 weeks.
