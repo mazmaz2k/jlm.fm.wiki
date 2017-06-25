@@ -30,6 +30,12 @@ at the end of this iteration, we would have also defined software requirements a
 * Omri, Adi and Alex work on app design.
 * Doron and  Gashawo work on fix email and fix notification.
 
+## Screen shots
+* Project Management Board - Iter4 - Start:
+![Project Management Board - Iter4 - Start](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20Start.png)
+* Project Management Board - Iter4 - End:
+![Project Management Board - Iter4 - End](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20end.png)
+
 # Issue Management:
 * [link to iteration 1 issues](https://github.com/mazmaz2k/jlm.fm/milestone/3)
 * [progress](https://github.com/mazmaz2k/jlm.fm/projects/1)
