@@ -1,4 +1,4 @@
-#Iteration 2
+# Iteration 2
 At this Iteration we would have to change design in the app.
 
 * Display radio main page.[link of issue](https://github.com/mazmaz2k/jlm.fm/issues/49)
@@ -15,6 +15,16 @@ at the end of this iteration, we would have also defined software requirements a
 we can change any time we want ,the background image that represents the status of the app.
 * The notification of the application is now fixed.
 * Now a client who use the application can send an direct e-mail to the manager of the radio.
+### What worked and worked less with this iteration:
+
+We didn't anticipated the amount of work it would require to implement the time-keeping mechanism, as it was hard to both write and test (checking that the notifications pops on time and when then should to). also the client had additional input on the apps design, as the feedback implied, they wanted to edit further the screen of the app. There facts will force us to postpone any additional new features, until every request is answered. Besides that, the animations turned out really good, it was a major boost to the overall appearance of the application.
+### Project progress:
+
+The project is in quite a good place, we implemented every feature that was initially asked by the client, so now we can focus on adding additional feature, while of course fixing any new problem that may rise. We do however need to stick to the timeline and not get carried away with objectives that are unobtainable in the remaining time frame. It is important to keep track of running objectives to see where we stand at all time.
+## Process, Methods & Tools
+
+We used Android Studio as our main developing environment. Each of us writes his code on his own local machine while we performed the actual merging, building and compiling on a single machine (Android Studio is a resource hog program).
+
 
 ## Some Pictures of What did we implement
 
@@ -37,6 +47,8 @@ we can change any time we want ,the background image that represents the status 
 * Design the main page by gallery slide.
 * Connect the application to database to import pictures.
 
+## Total Estimation
+We estimate the work length to be at 3 weeks.
 # Iteration Conclusion:
 Team works very well together, we have meetings on skype an also have a Whatsapp group and Gitter group , where all the members are always being connected and updated.
 
