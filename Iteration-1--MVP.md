@@ -32,7 +32,7 @@ at the end of this iteration, we would have also defined software requirements a
 
 ## Screen shots
 * Project Management Board - Iter1 - Start:
-![Project Management Board - Iter1 - Start](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20Start.png)
+![Project Management Board - Iter1 - Start](https://github.com/mazmaz2k/jlm.fm/blob/master/itar1-pic/im1.png)
 * Project Management Board - Iter1 - End:
 ![Project Management Board - Iter1 - End](https://github.com/mazmaz2k/jlm.fm/blob/master/Project%20Management%20Board%20-%20Iter4%20-%20end.png)
 
